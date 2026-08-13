@@ -1,4 +1,6 @@
 # 🛡️ CyberSecurity — Projeto de Phishing com Kali Linux
+<img width="966" height="801" alt="image" src="https://github.com/user-attachments/assets/5d245013-680b-4ef7-93b9-9e55595ae5b0" />
+
 
 Projeto desenvolvido durante a formação **CyberSecurity Specialist**, com o objetivo de estudar, em um **ambiente controlado e autorizado**, conceitos de **Engenharia Social, Phishing, Segurança da Informação e vetores de ataque**.
 
